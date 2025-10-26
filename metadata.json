@@ -1,0 +1,7 @@
+{
+  "name": "Graffiti Scout",
+  "description": "Use your device's camera to capture graffiti from a passing train and get an instant AI-powered analysis of the art style, colors, and message.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
